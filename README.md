@@ -170,25 +170,6 @@ await bayarlah.CancelTransaction({
 });
 ```
 
-## Development
-
-```bash
-npm install     # install dependencies
-npm run build   # compile src/ -> dist/
-npm run dev     # compile in watch mode
-npm run lint    # eslint src/**/*.ts
-npm test        # run jest
-```
-
-## Releasing
-
-Publishing to npm is automated via [`.github/workflows/publish.yml`](.github/workflows/publish.yml): pushing a `v*.*.*` tag whose version matches `package.json` triggers the workflow, which builds and runs `npm publish`. Authentication uses npm's [Trusted Publishing](https://docs.npmjs.com/trusted-publishers) (OIDC) — no stored token required. This needs a one-time setup on npmjs.com: on the package's *Settings* page, add a trusted publisher pointing at this GitHub repo and the `publish.yml` workflow file.
-
-```bash
-npm version patch   # or minor / major — bumps package.json and creates a git tag
-git push --follow-tags
-```
-
 ## License
 
 MIT
