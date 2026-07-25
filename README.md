@@ -178,6 +178,15 @@ npm run lint    # eslint src/**/*.ts
 npm test        # run jest
 ```
 
+## Releasing
+
+Publishing to npm is automated via [`.github/workflows/publish.yml`](.github/workflows/publish.yml): pushing a `v*.*.*` tag whose version matches `package.json` triggers the workflow, which builds and runs `npm publish`. This requires an `NPM_TOKEN` secret (an npm automation token) configured in the repo's GitHub Actions secrets.
+
+```bash
+npm version patch   # or minor / major — bumps package.json and creates a git tag
+git push --follow-tags
+```
+
 ## License
 
 MIT
