@@ -8,8 +8,6 @@ A TypeScript REST API wrapper for Bayarlah's terminal and payment endpoints. It 
 npm install bayarlah
 ```
 
-> Not published yet? Point `npm install` at the local folder or tarball instead, e.g. `npm install /path/to/bayarlah_npm` or `npm link` from this project.
-
 ## Quick start
 
 ```ts
@@ -78,6 +76,8 @@ All methods are `async` and take a single options object.
 
 Activates a terminal using vendor credentials; typically run once to obtain a `terminal_sn`/`terminal_key` pair for subsequent calls.
 
+Do `Activate` only only once. Bears repeating, only ONCE. The first time.
+
 ```ts
 await bayarlah.Activate({
   app_id: "APP-ID",
@@ -101,6 +101,7 @@ await bayarlah.CheckIn({
   os_info: "Android 14",
 });
 ```
+
 
 ### `CreateQR`
 
