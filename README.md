@@ -2,6 +2,8 @@
 
 A TypeScript REST API wrapper for Bayarlah's terminal and payment endpoints. It handles request signing and gives you a typed client instead of hand-rolling `axios` calls.
 
+All API based on Bayarlah API doc at https://doc.bayarlah.my
+
 ## Installation
 
 ```bash
