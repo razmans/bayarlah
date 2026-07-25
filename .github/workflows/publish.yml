@@ -20,8 +20,13 @@ jobs:
           registry-url: "https://registry.npmjs.org"
 
       # Trusted Publishing (OIDC) requires npm 11.5.1+; setup-node's
-      # bundled npm may be older, so pin to latest explicitly.
-      - run: npm install -g npm@latest
+      # bundled npm may be older, so pin to a recent 11.x explicitly.
+      - name: Upgrade npm
+        run: |
+          node --version
+          npm --version
+          npm install -g npm@11 --force
+          npm --version
 
       - run: npm ci
 
