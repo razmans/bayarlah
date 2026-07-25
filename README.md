@@ -114,7 +114,7 @@ await bayarlah.CreateQR({
   terminal_sn: "TERMINAL-SN",
   terminal_key: "TERMINAL-KEY",
   client_sn: "CLIENT-SN",
-  total_amount: "10.00",
+  total_amount: "100", //Total amount RM 1.00
   payway: "WECHAT",
   subject: "Order #123",
   operator: "cashier1",
@@ -130,7 +130,7 @@ await bayarlah.ScanCustomerQR({
   terminal_sn: "TERMINAL-SN",
   terminal_key: "TERMINAL-KEY",
   client_sn: "CLIENT-SN",
-  total_amount: "10.00",
+  total_amount: "100", //Total amount RM 1.00
   dynamic_id: "SCANNED-QR-CODE",
   subject: "Order #123",
   operator: "cashier1",
@@ -155,7 +155,7 @@ await bayarlah.RefundTransaction({
   terminal_key: "TERMINAL-KEY",
   client_sn: "CLIENT-SN",
   refund_request_no: "REFUND-REQUEST-NO",
-  refund_amount: "10.00",
+  refund_amount: "100", //Refund RM 1.00
   operator: "cashier1",
 });
 ```
